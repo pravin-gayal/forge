@@ -1,0 +1,11 @@
+{
+  "name": "forge-plugin",
+  "version": "1.0.0",
+  "description": "Forge — Engineering acceleration plugin for Claude Code",
+  "author": "Pravin Gayal <gayalpravin777@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pravin-gayal/forge"
+  }
+}

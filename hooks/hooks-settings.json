@@ -1,0 +1,87 @@
+{
+  "_comment": "IMPORTANT: Claude Code does NOT support a standalone hooks.json. Copy the 'hooks' block below into your ~/.claude/settings.json to activate Forge hooks. Replace FORGE_PLUGIN_PATH with the actual path to this plugin directory.",
+
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FORGE_PLUGIN_PATH/hooks/session-start.sh"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FORGE_PLUGIN_PATH/hooks/destructive-op-guard.sh",
+            "timeout": 5000
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FORGE_PLUGIN_PATH/hooks/rate-limiter.sh",
+            "timeout": 3000
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FORGE_PLUGIN_PATH/hooks/output-secret-filter.sh",
+            "timeout": 5000
+          },
+          {
+            "type": "command",
+            "command": "FORGE_PLUGIN_PATH/hooks/security-auto-trigger.sh",
+            "timeout": 5000
+          }
+        ]
+      },
+      {
+        "matcher": "Bash|Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FORGE_PLUGIN_PATH/hooks/output-secret-filter.sh",
+            "timeout": 5000
+          }
+        ]
+      }
+    ],
+    "TaskCompleted": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FORGE_HOOK_EVENT=TaskCompleted FORGE_PLUGIN_PATH/hooks/work-tracker.sh",
+            "timeout": 10000
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FORGE_HOOK_EVENT=Stop FORGE_PLUGIN_PATH/hooks/work-tracker.sh",
+            "timeout": 10000
+          }
+        ]
+      }
+    ]
+  }
+}
