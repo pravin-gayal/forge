@@ -1,0 +1,24 @@
+{
+  "name": "forge-marketplace",
+  "owner": {
+    "name": "Pravin Gayal",
+    "email": "gayalpravin777@gmail.com"
+  },
+  "metadata": {
+    "description": "Forge — Engineering acceleration plugin for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "forge",
+      "source": "./",
+      "description": "Forge — Engineering acceleration plugin for Claude Code. Covers the full lifecycle: Understand → Plan → Build → Review.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Pravin Gayal"
+      },
+      "homepage": "https://github.com/pravin-gayal/forge",
+      "repository": "https://github.com/pravin-gayal/forge",
+      "license": "MIT"
+    }
+  ]
+}
