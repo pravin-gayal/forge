@@ -66,6 +66,15 @@ For code quality, security, and verification.
 
 ---
 
+## Cross-Cutting
+Applies within any phase, not tied to a specific one.
+
+| Skill | Command | When to Use |
+|---|---|---|
+| `forge:humanizer` | `/humanizer` | Turn on de-AI-ifying rewrites for the rest of the session, before writing docs/reports/PR text |
+
+---
+
 ## Adaptive Pipeline — Match to Task Size
 
 | Task Size | Signal | Path |
