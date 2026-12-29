@@ -93,6 +93,16 @@ Applies within any phase, not tied to a specific one.
 3. Domain skills (healthcare, kafka, spring-boot, aws) activate within pipeline stages based on project signals
 4. Simple factual questions that clearly don't require a skill — answer directly
 
+### Flutter
+
+| Skill | Command | When to Use |
+|---|---|---|
+| `forge:flutter-setup` | `/flutter-setup` | New app, or app missing the `lib/core/` baseline |
+| `forge:flutter-feature` | `/flutter-feature` | Adding or changing a feature (layers, Riverpod, errors, routes) |
+| `forge:flutter-design-system` | Auto | Any UI work: colors, spacing, text, assets, strings, widget structure |
+| `forge:flutter-testing` | Auto | Writing tests for notifiers, repositories, screens |
+| `forge:flutter-review` | Auto via `/review` | Reviewing Dart changes (runs the audit script) |
+
 ### Domain Auto-Detection
 
 Forge scans the project and activates domain-specific checks:
@@ -101,6 +111,7 @@ Forge scans the project and activates domain-specific checks:
 - Kafka in dependencies → Event streaming idempotency rules active
 - `*.tf` / CDK / SAM → AWS/infrastructure rules active
 - `Dockerfile` / `docker-compose` → Container best practices active
+- `pubspec.yaml` with `flutter:` → Flutter conventions active: use `flutter-*` skills, `flutter-developer` agent, Flutter review checks
 
 ---
 
@@ -123,6 +134,7 @@ Forge scans the project and activates domain-specific checks:
 ### Implementers (build things)
 Backend: `spring-boot-engineer`, `python-fastapi-developer`, `nodejs-developer`, `golang-developer`
 Frontend: `react-developer`, `typescript-developer`, `nextjs-developer`
+Mobile: `flutter-developer`
 Data: `kafka-engineer`, `sql-developer`, `data-pipeline-engineer`
 Infra: `terraform-engineer`, `docker-engineer`, `kubernetes-engineer`, `aws-engineer`
 

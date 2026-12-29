@@ -1,6 +1,6 @@
 {
   "name": "forge",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Forge — Engineering acceleration plugin for Claude Code. Covers the full lifecycle: Understand → Plan → Build → Review. Includes codebase onboarding, reverse architecture reconstruction, question generation, disciplined delivery pipeline, multi-agent dispatch, and security automation.",
   "author": {
     "name": "Pravin Gayal",
@@ -33,6 +33,10 @@
     "debugging",
     "refactoring",
     "data-pipelines",
-    "microservices"
+    "microservices",
+    "flutter",
+    "dart",
+    "riverpod",
+    "mobile"
   ]
 }

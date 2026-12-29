@@ -1,0 +1,6 @@
+
+# Generated code (recreate with: flutter gen-l10n && dart run build_runner build)
+*.g.dart
+*.freezed.dart
+lib/gen/
+lib/l10n/app_localizations*.dart

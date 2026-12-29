@@ -75,6 +75,10 @@ Auto-select tier based on `git diff --stat`:
 - Is late-arriving data handled?
 - Are there data volume guard-rails (max batch size, backpressure)?
 
+**Flutter Domain** (activate when: `pubspec.yaml` present or `.dart` files changed — at every tier)
+- Run the `forge:flutter-review` skill: format/analyze/test, its audit script, and its checklist
+- Merge its findings into this review's table
+
 **Infrastructure Domain** (activate when: Terraform, K8s, Docker, AWS changed)
 - Are IAM permissions following least-privilege?
 - Are resource limits (CPU, memory) set on containers?

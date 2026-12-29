@@ -1,6 +1,5 @@
 {
   "_comment": "IMPORTANT: Claude Code does NOT support a standalone hooks.json. Copy the 'hooks' block below into your ~/.claude/settings.json to activate Forge hooks. Replace FORGE_PLUGIN_PATH with the actual path to this plugin directory.",
-
   "hooks": {
     "SessionStart": [
       {
@@ -47,6 +46,11 @@
             "type": "command",
             "command": "FORGE_PLUGIN_PATH/hooks/security-auto-trigger.sh",
             "timeout": 5000
+          },
+          {
+            "type": "command",
+            "command": "FORGE_PLUGIN_PATH/hooks/dart-format.sh",
+            "timeout": 10000
           }
         ]
       },

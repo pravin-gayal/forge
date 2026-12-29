@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "App Name",
+  "retry": "Try again",
+  "errorNetwork": "No connection. Check your internet and try again.",
+  "errorUnauthorized": "Your session has expired. Please sign in again.",
+  "errorNotFound": "We couldn't find what you were looking for.",
+  "errorValidation": "Some details aren't valid. Please check and try again.",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "homeTitle": "Home"
+}

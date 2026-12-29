@@ -36,6 +36,10 @@ Phase 4: REVIEW        /review  /wrap
 /review           # Code review (tiered, domain-aware)
 /debug            # Root cause investigation
 /wrap             # End-of-session handoff
+
+# Flutter
+/flutter-setup    # Production baseline for a new/existing Flutter app
+/flutter-feature  # Build a feature: model → repository → Riverpod → screen → tests
 ```
 
 ---
@@ -58,6 +62,7 @@ forge/
 │   ├── hooks-settings.json        # Hook config (copy into settings.json)
 │   ├── session-start.sh           # Injects using-forge at session start
 │   ├── output-secret-filter.sh    # Masks secrets and PHI in tool output
+│   ├── dart-format.sh             # Formats .dart files after each edit
 │   ├── destructive-op-guard.sh    # Blocks git force-push, rm -rf, DROP TABLE
 │   ├── security-auto-trigger.sh   # Escalates to security-auditor on risk signals
 │   ├── rate-limiter.sh            # Prevents runaway MCP loops
@@ -75,6 +80,11 @@ forge/
 │   ├── logical-tasks/             # Task decomposition with dependency DAG
 │   ├── implementation/            # Parallel agent dispatch + context forwarding
 │   ├── code-review/               # Tiered review (Tier 1/2/3, domain-aware)
+│   ├── flutter-setup/             # Flutter baseline + verified templates/
+│   ├── flutter-feature/           # Layers, Riverpod 3 rules, errors, navigation
+│   ├── flutter-design-system/     # Tokens, theme, assets, l10n, widget rules
+│   ├── flutter-testing/           # Notifier, repository, widget tests
+│   ├── flutter-review/            # Flutter review checklist + scripts/flutter_audit.sh
 │   ├── verification/              # Acceptance criteria validation with evidence
 │   ├── systematic-debugging/      # Scientific root cause investigation
 │   └── session-wrap/              # Session cleanup and handoff
@@ -100,6 +110,8 @@ forge/
 │       │   └── nodejs-developer.md
 │       ├── frontend/
 │       │   └── react-developer.md
+│       ├── mobile/
+│       │   └── flutter-developer.md
 │       ├── data/
 │       │   ├── kafka-engineer.md
 │       │   ├── sql-developer.md
@@ -120,6 +132,8 @@ forge/
     ├── review.md                  # /review
     ├── ask.md                     # /ask
     ├── debug.md                   # /debug
+    ├── flutter-setup.md           # /flutter-setup
+    ├── flutter-feature.md         # /flutter-feature
     └── wrap.md                    # /wrap
 ```
 

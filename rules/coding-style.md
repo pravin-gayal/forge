@@ -70,6 +70,23 @@ public PatientController(PatientService patientService) {
 
 ---
 
+## Dart / Flutter
+
+Full detail in the `flutter-*` skills; these always apply.
+- Import `package:material_ui/material_ui.dart`; `package:flutter/material.dart` is deprecated
+- `very_good_analysis` clean — zero analyzer issues; package imports only
+- State with `flutter_riverpod` 3 only — no GetX, `provider`, Riverpod `legacy.dart`
+- `ref.watch` in `build`, `ref.read` in callbacks, `ref.listen` for side effects; check `ref.mounted` / `context.mounted` after every `await`
+- Layers per feature: `domain/` ← `data/` ← `presentation/`; dio only in repositories, `BuildContext` only in widgets
+- Repositories throw `AppException`; users only see `errorMessage(context.l10n, error)`
+- No hardcoded colors, sizes, radii, durations, font sizes, asset paths or user-facing strings in widgets — theme, tokens, `Assets.*`, `.arb`
+- Extract widget classes, not `_buildX()` helper methods; `const` wherever possible
+- Dispose every controller, focus node and subscription; `.builder` for unbounded lists
+- Navigation only through go_router and `AppRoutes`
+- Never hand-edit generated files (`*.g.dart`, `*.freezed.dart`, `lib/gen/`, `app_localizations*.dart`)
+
+---
+
 ## SQL
 
 - Parameterized queries — never string concatenation with user input
